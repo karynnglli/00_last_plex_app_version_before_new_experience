@@ -1,4 +1,4 @@
-# -00_last_plex_app_version_before_new_experience
+# 00_last_plex_app_version_before_new_experience
 This is the last version of the Plex Android App before the New Plex Experience was released in 2026.
 You can roll back to this verion by uninstalling the new plex app you have installed, and then installing from these APKs
 
