@@ -6,11 +6,11 @@ The "Google Play (arm64v8a)" APK is the one that's used on modern Google Pixel p
 
 These files can also be found on Plex's download site (for now)
 
-    Google Play (armv7a)
-    Google Play (arm64v8a)
-    Google Play (x86)
-    Google Play (x86_64)
-    Amazon AppStore (armv7a) or Amazon Fire OS Devices (armv7a)
+    Android TV 32-bit (armv7a): https://downloads.plex.tv/Kepler/kepler-armeabi-v7a-googlePlay-10.26.0.2578-6cc7ea1a.apk
+    Android TV 64-bit (arm64v8a): https://downloads.plex.tv/Kepler/kepler-arm64-v8a-googlePlay-10.26.0.2578-6cc7ea1a.apk
+    Google Play 32-bit (x86): https://downloads.plex.tv/Kepler/kepler-x86_64-googlePlay-10.26.0.2578-6cc7ea1a.apk
+    Google Play 64-bit (x86_64): https://downloads.plex.tv/Kepler/kepler-x86_64-googlePlay-10.26.0.2578-6cc7ea1a.apk
+    Amazon AppStore (armv7a) or Amazon Fire OS Devices (armv7a): https://downloads.plex.tv/Kepler/kepler-armeabi-v7a-amazon-10.26.0.2578-6cc7ea1a.apk
 
 You can compare the hashes of these files with the ones on Plex's download site
 
